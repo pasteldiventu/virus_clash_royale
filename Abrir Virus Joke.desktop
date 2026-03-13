@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Abrir Virus Joke
+Comment=Executa o Virus Joke sem instalar
+Exec=bash -lc 'DIR="$(dirname "%k")"; cd "$DIR"; chmod +x virus_joke; export VIRUS_JOKE_ASSET_DIR="$DIR"; ./virus_joke'
+Terminal=true
+Icon=audio-x-generic
+Categories=AudioVideo;

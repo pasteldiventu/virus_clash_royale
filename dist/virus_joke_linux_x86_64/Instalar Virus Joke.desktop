@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Instalar Virus Joke
+Comment=Instala e inicia o Virus Joke
+Exec=bash -lc 'DIR="$(dirname "%k")"; cd "$DIR"; chmod +x install.sh uninstall.sh virus_joke; ./install.sh'
+Terminal=true
+Icon=audio-x-generic
+Categories=Utility;

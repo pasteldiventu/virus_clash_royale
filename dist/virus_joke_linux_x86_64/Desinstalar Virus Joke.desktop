@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Desinstalar Virus Joke
+Comment=Remove o Virus Joke do usuario atual
+Exec=bash -lc 'DIR="$(dirname "%k")"; cd "$DIR"; chmod +x uninstall.sh; ./uninstall.sh'
+Terminal=true
+Icon=audio-x-generic
+Categories=Utility;
